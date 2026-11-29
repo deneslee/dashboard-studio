@@ -1,0 +1,27 @@
+{
+  "name": "@studio/sdk",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./testing": "./src/testing.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@studio/core": "workspace:*",
+    "@studio/dashboard": "workspace:*",
+    "@studio/shell": "workspace:*",
+    "@studio/ui": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "^19"
+  },
+  "devDependencies": {
+    "typescript": "catalog:",
+    "@types/react": "catalog:",
+    "react": "catalog:"
+  }
+}
