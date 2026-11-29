@@ -1,0 +1,20 @@
+{
+  "name": "@studio/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@studio/sdk": "workspace:*",
+    "@studio/convex": "workspace:*",
+    "@studio/plugin-echarts": "workspace:*",
+    "@studio/plugin-data-static": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "catalog:",
+    "@types/react": "catalog:",
+    "react": "catalog:"
+  }
+}

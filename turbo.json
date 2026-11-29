@@ -1,0 +1,20 @@
+{
+  "$schema": "https://turborepo.dev/schema.json",
+  "tasks": {
+    "typecheck": {
+      "dependsOn": ["^typecheck"]
+    }
+  },
+  "boundaries": {
+    "tags": {
+      "core": { "dependencies": { "deny": ["domain", "ui", "shell", "sdk", "backend", "plugin", "app"] } },
+      "domain": { "dependencies": { "allow": ["core"] } },
+      "ui": { "dependencies": { "deny": ["core", "domain", "shell", "sdk", "backend", "plugin", "app"] } },
+      "shell": { "dependencies": { "allow": ["core", "ui"] } },
+      "sdk": { "dependencies": { "allow": ["core", "domain", "shell", "ui"] } },
+      "backend": { "dependencies": { "allow": ["domain", "core"] } },
+      "plugin": { "dependencies": { "deny": ["plugin", "backend", "app"] } },
+      "app": { "dependents": { "deny": ["core", "domain", "ui", "shell", "sdk", "backend", "plugin"] } }
+    }
+  }
+}

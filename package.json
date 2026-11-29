@@ -1,0 +1,20 @@
+{
+  "name": "dashboard-studio",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "turbo run typecheck",
+    "boundaries": "turbo boundaries",
+    "check": "pnpm typecheck && pnpm boundaries",
+    "roadmap": "node scripts/roadmap.mjs",
+    "deps": "pnpm dlx taze -r"
+  },
+  "devDependencies": {
+    "turbo": "catalog:",
+    "typescript": "catalog:"
+  }
+}
