@@ -30,7 +30,7 @@ Dynamic tokens (for example spacing in compact density) are CSS variables per mo
 
 ## Codegen
 
-- Tool: Terrazzo first. Style Dictionary is the fallback. M1 research confirms Resolver support.
+- Use Terrazzo for the DTCG Resolver. A local build verified the light/comfortable and dark/compact CSS permutations. [M1 UI research](../milestones/M1-slice/research/ui-foundation.md)
 - Outputs: CSS variables, a TS union of semantic names (`SemanticTokenName`), and the Mantine theme object.
 - `chartTheme` contributions map semantic values to chart themes.
 

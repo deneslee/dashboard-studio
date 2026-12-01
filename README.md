@@ -7,7 +7,7 @@ A plugin-based builder for data apps: dashboards with charts, inputs and actions
 - Contracts: [`docs/contracts/`](docs/contracts/)
 - Decisions: [`docs/adr/`](docs/adr/)
 - Plan: [`docs/roadmap.md`](docs/roadmap.md)
-- Terms: [`CONTEXT.md`](CONTEXT.md)
+- Terms: [`GLOSSARY.md`](GLOSSARY.md)
 - Rules for agents: [`AGENTS.md`](AGENTS.md)
 
 ## Layout

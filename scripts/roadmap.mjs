@@ -4,9 +4,9 @@ import { join } from 'node:path';
 
 const dir = 'docs/milestones';
 const parse = (text) => {
-  const block = /^---\n([\s\S]*?)\n---/.exec(text)?.[1] ?? '';
+  const block = /^---\r?\n([\s\S]*?)\r?\n---/.exec(text)?.[1] ?? '';
   return Object.fromEntries(
-    block.split('\n').map((line) => {
+    block.split(/\r?\n/).map((line) => {
       const [key, ...rest] = line.split(':');
       return [key.trim(), rest.join(':').trim()];
     }),

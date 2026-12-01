@@ -5,7 +5,7 @@
 ## Plugin = package + manifest + loaders
 
 - A plugin is one package in `plugins/<name>`. Its default export is a `PluginModule` made with `definePlugin()`.
-- `manifest` is static. The app reads it without loading plugin code. Keep it serializable (only `Label` functions are allowed), so a sandbox can read it later.
+- `manifest` is static. The app reads it from the plugin entry point before loading contribution implementations. Keep it serializable (only `Label` functions are allowed), so a sandbox can read it later.
 - `contributions` has one lazy loader per contribution in `manifest.contributes`. One plugin can contribute to many extension points.
 - A contribution's global key is `<pluginId>/<contributionId>`, for example `echarts/line`.
 
@@ -63,6 +63,10 @@ A plugin has no other way to reach the host or other plugins.
 - `manifest.version`: plugin semver.
 - `manifest.sdk`: semver range of `@studio/sdk`. An incompatible range fails the plugin with `sdk-incompatible`.
 - Service ids are stable. A breaking change gets a new id (`search.v2`).
+
+## Localized labels
+
+Each plugin owns its namespaced locale files. The shared Paraglide project compiles them with app and shell messages. Resolve callable manifest labels in the active locale. Reject duplicate message IDs during generation. [M1 UI research](../milestones/M1-slice/research/ui-foundation.md)
 
 ## Conformance
 

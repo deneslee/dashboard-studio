@@ -35,7 +35,8 @@ DashboardRecord            (Convex row: id, workspaceId, revision, updatedAt, up
 - No real-time co-editing in v1. Saved changes appear live to other users through Convex reactivity.
 - Edit mode with explicit save. Undo and redo use patches in the editor store.
 - Each save writes the old version to `dashboardHistory`.
-- Convex validates the document with `@studio/dashboard` before it saves.
+- Convex validates the document envelope, versions, section depth, layout and JSON payload shape with `@studio/dashboard` before saving. Keep plugin config payloads intact, including those for unavailable plugins. On load, the app resolves each contribution's schema and isolates config errors per instance.
+- A revision conflict returns the `stale-revision` error so the editor can preserve local edits and offer a reload.
 
 ## Export and import
 

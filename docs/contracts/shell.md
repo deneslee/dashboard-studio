@@ -32,7 +32,7 @@ The shell is part of the starter. It has no dashboard code.
 
 ## Context bar
 
-- Same `size`, `placement` and `width` as the sidebar. No hover.
+- Uses the sidebar's `size` and `placement` values. Width is 280–640 px, with a default of 360 px. Hover reveal is a sidebar setting.
 - v1 shows **tabs**. A later setting can switch to header dropdowns.
 - Plugins add tabs through `shell.contextPanel`. `when` filters them by route.
 

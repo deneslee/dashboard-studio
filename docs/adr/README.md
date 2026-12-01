@@ -1,6 +1,6 @@
 # Architecture decision records
 
-One file per decision. Status: `accepted` or `open`. A changed decision gets a new ADR that supersedes the old one.
+One file per decision. Status: `accepted`, `open` or `superseded`. A changed decision gets a new ADR that supersedes the old one.
 
 | ADR | Title | Status |
 |---|---|---|
@@ -25,5 +25,6 @@ One file per decision. Status: `accepted` or `open`. A changed decision gets a n
 | [0019](0019-tooling.md) | Monorepo tooling | accepted |
 | [0020](0020-i18n.md) | i18n with Paraglide JS | accepted |
 | [0021](0021-testing.md) | Testing and the conformance kit | accepted |
-| [0022](0022-docs-and-planning.md) | Docs and planning rules | accepted |
+| [0022](0022-docs-and-planning.md) | Docs and planning rules | superseded by 0024 |
 | [0023](0023-milestones.md) | Milestone order | accepted |
+| [0024](0024-repository-planning.md) | Repository planning and portable handoffs | accepted |

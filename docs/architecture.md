@@ -50,6 +50,10 @@ An arrow means "is used by".
 - Only the product UI needs it → it goes in an **app feature** (`apps/web/src/features/*`).
 - Only one plugin needs it → it stays in that plugin.
 
+Use relative imports within packages and published exports between packages. Start with flat files and group related files when an implementation needs them. Use kebab-case for new source files and PascalCase for React component exports, preserving filenames required by Convex, routing and code generation.
+
+Routes compose product features. Keep package commands with their package and the feature-import lint rule in `apps/web`. Keep the SDK root and `@studio/sdk/testing` as its public entry points. Decide where to package plugin-owned Convex components with the first server datasource in M4. [Folder-structure decisions](milestones/M1-slice/research/contract-audit.md)
+
 ## Boundary rules
 
 1. Dependencies follow the graph above. No cycles.
@@ -81,7 +85,7 @@ An arrow means "is used by".
 | `shell.nav` | `shell` | Nav tree nodes |
 | `shell.contextPanel` | `shell` | Context bar tabs |
 | `shell.spotlight` | `shell` | Commands and search providers |
-| `shell.headerAction` | `shell` | Buttons in page and widget headers |
+| `shell.headerAction` | `shell` | Actions in page and dashboard headers and widget menus |
 | `shell.topnav` | `shell` | Items in the top bar slot |
 | `settings.page` | `shell` | Settings pages |
 

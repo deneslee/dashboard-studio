@@ -10,6 +10,8 @@ depends: []
 
 **Goal:** Prove the plugin contract end to end with one thin path.
 
+Build from the [slice specification and ordered tasks](spec.md).
+
 ## Scope
 
 - Workspace tooling: `vp` in packages, lint rule for app features, CI on `pnpm check`.
@@ -33,9 +35,7 @@ depends: []
 
 ## Research
 
-- Is Convex Auth v2 stable, and does it work with TanStack Start in SPA mode?
-- Does Terrazzo support the DTCG Resolver module? Else Style Dictionary.
-- How do plugins ship Paraglide messages: one project per plugin, or one shared project?
-- react-grid-layout v2 API: controlled layout from the document, breakpoint derivation.
-- TanStack Start SPA mode with Convex: set-up and routing.
-- `vp` inside a Turborepo + pnpm monorepo: per-package config and caching.
+- [Convex Auth v2 and TanStack Start SPA routing](research/auth-and-spa.md)
+- [DTCG Resolver, plugin messages and controlled grid layouts](research/ui-foundation.md)
+- [Package-local Vite+ and Turbo caching](research/toolchain.md)
+- [Contract coverage and the seven folder-structure decisions](research/contract-audit.md)

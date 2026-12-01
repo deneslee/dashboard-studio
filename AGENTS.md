@@ -4,7 +4,7 @@ Rules for every agent and person who works in this repo.
 
 ## Read first
 
-1. `CONTEXT.md`: use its terms.
+1. `GLOSSARY.md`: use its terms.
 2. `docs/architecture.md`: module map, boundaries, constraints.
 3. The contract for the area you change, in `docs/contracts/`.
 4. The current milestone in `docs/milestones/`.
@@ -44,6 +44,8 @@ Never use `npx`. Use `pnpm dlx` or `pnpm exec`.
 - Never edit `docs/roadmap.md` by hand. Run `pnpm roadmap`.
 - Planning files never explain the system. That goes here or in a skill.
 - Keep files short. Use lists. Remove sentences that add no value.
+- Changing terminology, boundaries or a decision? Follow [domain conventions](docs/agents/domain.md).
+- Writing research, specs, tasks, reviews or a session handoff? Use the [milestone tracker](docs/agents/issue-tracker.md).
 
 ## Git
 

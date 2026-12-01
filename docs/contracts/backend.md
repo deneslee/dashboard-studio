@@ -27,11 +27,11 @@
 | `connections` | Datasource connection settings (no secrets) |
 | `secrets` | Encrypted secrets per connection. Never returned to the client |
 
-All rows have `workspaceId`, so orgs stay possible later.
+Workspace-owned rows carry `workspaceId`. The workspace row uses its own id.
 
 ## Rules
 
-- Every mutation checks the caller's role.
-- Every dashboard save validates the document with `@studio/dashboard` and checks `revision`.
+- Every workspace query and mutation verifies authenticated membership. Mutations also check the role required for the operation.
+- Every dashboard save validates the structural [document contract](document.md) with `@studio/dashboard` and checks `revision`. A stale revision leaves the dashboard and history unchanged.
 - Server datasources and actions run in Node actions (`"use node"`).
 - Development uses local Convex.
